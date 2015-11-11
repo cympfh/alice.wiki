@@ -1,6 +1,6 @@
 # Easy Usage
 
-Prepare your text file (according to [example](example)), and let it be `./text`.
+Prepare your text file (see [example](example) for its format), and let it be `./text`.
 At first `./alice` will read a file specified in cmdline option, or from stdin.
 
 ```bash
