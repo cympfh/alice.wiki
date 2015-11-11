@@ -1,14 +1,10 @@
 
-training data
+# text (training data)
 
-```bash
-   wc /tmp/text
-200
-```
-
-```bash
-   head /tmp/text
-```
+- 1 line = 1 sentence
+- sentence = array separated by space
+- unit of sentence = WORD <delimiter> POS
+- <delimiter> = _ in default (please see `-d` option)
 
 ```
 Recombinant_JJ galectin-3_NN was_VBD labeled_VBN with_IN iodine-123_NN and_CC in_FW vitro_FW binding_NN assays_NNS were_VBD conducted_VBN to_TO test_NN -LRB-_-LRB- 123_CD -RRB-_-RRB- I-galectin-3_NN ability_NN to_TO bind_VB to_TO ECM_NNP targets_NNS ._.
