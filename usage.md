@@ -1,7 +1,7 @@
 # Easy Usage
 
 Prepare text file (according to [example](example)), and let it be `./text`.
-`./alice` can read a file specified in option, or from stdin.
+At first `./alice` will read a file specified in cmdline option, or from stdin.
 
 ```bash
    ./alice ./test
