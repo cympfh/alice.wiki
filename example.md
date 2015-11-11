@@ -18,7 +18,7 @@ The_DT binding_NN specificity_NN to_TO hK2_NN was_VBD evaluated_VBN by_IN both_C
 SPECT/CT_NN imaging_NN of_IN subcutaneous_JJ and_CC intra-tibial_JJ LNCaP_NN xenografts_NNS was_VBD used_VBN to_TO visualize_VB the_DT tumours_NNS ._.
 ```
 
-run
+# example run
 
 ```bash
    ./alice /tmp/text
