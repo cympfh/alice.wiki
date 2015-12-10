@@ -1,0 +1,1 @@
+Alice learns Union of (Classed and Regular) Pattern Language with something like Minimal-Language-Strategy.
